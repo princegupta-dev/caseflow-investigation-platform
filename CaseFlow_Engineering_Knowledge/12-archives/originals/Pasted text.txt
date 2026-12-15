@@ -1,0 +1,418 @@
+Now I understand what you're looking for. You don't want to complete a collection of disconnected tutorials. You want to **become a better engineer by building one serious, production-style application**, and finish with a project that proves what you've learned.
+
+I agree. This is a much better approach.
+
+We're going to change our learning methodology completely.
+
+# **Our main project: CaseFlow**
+
+
+
+New flagship engineering project
+
+Portfolio project
+
+
+
+**CaseFlow — Investigation & Intelligence Management Platform**
+
+We'll build a platform where investigators can manage cases, search people and entities, discover relationships, analyze events, and collaborate on investigations.
+
+The application will use synthetic data and simulated integrations. It won't depend on any confidential I4C data.
+
+[C3 AI Intelligence Analysis](https://images.openai.com/static-rsc-4/D2xNFjpF2zNkZSfFipCrtI5q-u1mMktSS0D2jfa2Pt14LuJ_Npfiu8AWMczZUDRcvCDwDTMdGFJR9AcMtL_wEMm1dEmdetIgFnLhGnbVSL7H7r59nEy0DJ4KApM_xiOsYYfzemC0uLFdDsUz8ho9-eRAfdLAILv2nCHL8lEk4pg?purpose=inline)
+
+[c3.ai](https://c3.ai/products/applications/c3-ai-intelligence-analysis?utm_source=chatgpt.com)
+
+This is a particularly good project because it combines your backend experience with the technologies you need to master for senior engineering roles.
+
+## **1. What are we going to build?**
+
+Imagine an organization has hundreds of investigators working on thousands of cases.
+
+An investigator should be able to:
+
+- Create and manage investigations.
+- Search people, phone numbers, email addresses and entities.
+- Upload and manage evidence.
+- Discover relationships between entities.
+- View investigation timelines.
+- Receive real-time notifications.
+- Generate investigation reports.
+- Maintain a complete audit trail.
+
+Supervisors should be able to assign cases, review activities and manage permissions.
+
+## **2. What the final application will look like**
+
+**1. Investigation dashboard**
+
+[Cybersecurity Analytics Dashboard by Juice Lab UI/UX Development Agency on Dribbble](https://images.openai.com/static-rsc-4/EzCDEJzmfdQ0X51q9iIDE1LEw4kxD0-5EwomFGRm35ZCZ_I9M4hjG6vBYKjvcDastRk0FteXjEV2gcrGbMy6MnlIa7CsdMCEsaSEyvoyaaFPSvzUpxnUYkI8RphAqr0ahdgvElBzXGHkY8BE6CqknyC_PjckNzueRHUccKeeXMc?purpose=inline)
+
+[dribbble.com](https://dribbble.com/shots/27632830-Cybersecurity-Analytics-Dashboard?utm_source=chatgpt.com)
+
+Case statistics, recent activities, pending investigations and alerts.
+
+**2. Investigation search**
+
+[Flowsint - Automated graph analysis & intelligence](https://images.openai.com/static-rsc-4/iXZCBsNlbQ4_mXJ3x730tgTiWcEB-FZFfrXcY2CrFlnkXClSRYABXhPysawFBwgEFmw74dP2TCwBMTfoU4m2ziYNSUZLfyjdalexrrNccQIfKB8oR_hCPsxTjJE25zYNrjImpijl_3eW2ZT4fKzmMEN9a9Y1KMAO9wWDyKQ8p_Q?purpose=inline)
+
+[flowsint.io](https://www.flowsint.io/?utm_source=chatgpt.com)
+
+Advanced search, filtering, pagination and large datasets.
+
+**3. Entity link analysis**
+
+[Y2 - Graph-Powered Intelligence Platform & API | Global Monitoring](https://images.openai.com/static-rsc-4/8HdTeBE8oRynbs0vFpQi0dCYu3SvRoOIMYp2gdMyEEAgFfxvYdgUZGoDXB-ngaK5VWPAmhc097DgSb5kZfHT2vLRySZUkYaY5E2GJ1LVybVYKIs7ZGfLTc_4lgzihOQon6EEYIfqPyGGBI7-lEMNNQEsfB0tadcPUc9yIUkG_DM?purpose=inline)
+
+[y2.dev](https://y2.dev/?utm_source=chatgpt.com)
+
+Visualize relationships between people, accounts, devices and cases.
+
+**4. Investigation details**
+
+[Digital Intelligence](https://images.openai.com/static-rsc-4/IDw-z9SjqG8N9haPMXY4zIg2IOvmS5O7w4u_xitndKM1btr1M2E1g7D-lPjp6hVWXCztdGsXB11PTBE3tIalqknlSvLPxbWN5HPxrxh6OofXmzsjBueRvOnoes7gKVAlnB9mE6ThIc7KMch-kUUvb2N94qxAhM67RnVKv7c3SFA?purpose=inline)
+
+[digitalintelligence.com](https://digitalintelligence.com/solutions/forensic_case_management?utm_source=chatgpt.com)
+
+Evidence, activity history, assigned investigators and case status.
+
+These are design references for the application we'll implement, not existing product screenshots.
+
+# **3. Technology stack**
+
+We'll use technologies that are relevant to your target senior backend and full-stack roles.
+
+**Frontend**
+
+React 18+
+
+TypeScript
+
+TanStack Query
+
+React Router
+
+Vitest
+
+Playwright
+
+**Backend**
+
+Node.js
+
+NestJS
+
+TypeScript
+
+REST APIs
+
+WebSockets
+
+**Data and messaging**
+
+PostgreSQL
+
+Redis
+
+BullMQ
+
+Apache Kafka
+
+Apache Flink
+
+**Advanced backend**
+
+Kotlin
+
+OAuth2/OIDC
+
+RBAC/ABAC
+
+Vault
+
+**Infrastructure**
+
+Docker
+
+Docker Compose
+
+Kubernetes
+
+CI/CD
+
+GitHub Actions
+
+We'll introduce these technologies when the problem requires them. We won't use Kafka just because it's available, or introduce microservices just to make the architecture look impressive.
+
+# **4. The complete engineering curriculum**
+
+This is our project development roadmap. Every phase produces working functionality.
+
+## **Phase 1 — Foundation and domain modelling**
+
+Start here
+
+- Understand requirements and user journeys.
+- Domain modelling and entity relationships.
+- Database schema design.
+- Modular monolith architecture.
+- TypeScript fundamentals and project structure.
+- Git, configuration and environment management.
+
+**Deliverable:** Project skeleton and architecture documentation.
+
+## **Phase 2 — Backend engineering**
+
+- Node.js event loop and libuv.
+- NestJS modules, controllers and providers.
+- Dependency injection.
+- Middleware, guards, interceptors and pipes.
+- REST API design.
+- DTOs, validation and exception handling.
+- PostgreSQL, TypeORM and migrations.
+- Transactions, indexes and query optimization.
+
+**Deliverable:** Working investigation management APIs.
+
+## **Phase 3 — Frontend engineering**
+
+- React rendering and reconciliation.
+- State management.
+- Hooks and component architecture.
+- React Router.
+- TanStack Query.
+- Caching and query invalidation.
+- Pagination and virtualization.
+- Forms and validation.
+- Component and integration testing.
+
+**Deliverable:** Functional investigation dashboard.
+
+## **Phase 4 — Authentication and application security**
+
+- Sessions and JWT.
+- OAuth2 and OIDC.
+- RBAC and ABAC.
+- OWASP vulnerabilities.
+- Password hashing and encryption.
+- Secure secrets management with Vault.
+- Audit logging.
+- Service-to-service authentication.
+- Rate limiting and API security.
+
+**Deliverable:** Secure multi-role application.
+
+## **Phase 5 — Redis and asynchronous processing**
+
+- Redis data structures.
+- Caching strategies.
+- Cache invalidation.
+- Redis Cluster and hash slots.
+- BullMQ and worker architecture.
+- Retries, dead-letter queues and idempotency.
+- Distributed locks and concurrency.
+
+**Deliverable:** Background report generation and notification processing.
+
+## **Phase 6 — Kafka and distributed systems**
+
+- Producers and consumers.
+- Partitions and consumer groups.
+- Offsets and delivery guarantees.
+- Event-driven architecture.
+- Idempotent event handlers.
+- Outbox pattern.
+- Backpressure and retries.
+- Event replay and failure recovery.
+
+**Deliverable:** Real-time investigation event pipeline.
+
+## **Phase 7 — Third-party integrations**
+
+- External REST APIs.
+- OpenAPI contracts.
+- Authentication and data mapping.
+- Timeouts and exponential backoff.
+- Circuit breakers.
+- Rate limiting.
+- Contract testing.
+- Versioning and backward compatibility.
+
+**Deliverable:** Simulated external intelligence provider integrations.
+
+## **Phase 8 — Apache Flink and Kotlin**
+
+- Kotlin fundamentals.
+- Flink architecture.
+- Stream transformations.
+- Event time and watermarks.
+- Windows and state.
+- Checkpoints and recovery.
+- Kafka-Flink integration.
+
+**Deliverable:** Real-time suspicious activity detection pipeline.
+
+## **Phase 9 — Testing and production readiness**
+
+- TDD.
+- Jest and Supertest.
+- Testcontainers.
+- Playwright.
+- Performance testing.
+- Logging and observability.
+- Docker and Kubernetes.
+- CI/CD and dependency scanning.
+- Production incident simulation.
+
+**Deliverable:** Tested, deployable application.
+
+## **Phase 10 — System design and engineering defence**
+
+- Architecture decisions.
+- Scaling and high availability.
+- Failure scenarios.
+- Security trade-offs.
+- Capacity planning.
+- Performance optimization.
+- Technical documentation.
+- Senior-level mock interviews.
+
+**Deliverable:** Portfolio-ready engineering project and architecture case study.
+
+# **5. How I'll teach you every concept**
+
+This is the most important part.
+
+We won't follow the typical tutorial approach.
+
+For every feature, we'll follow this learning cycle:
+
+1. **Understand the problem**
+
+   Why does the feature exist? What real-world engineering problem are we solving?
+2. **Understand internals**
+
+   First principles, memory, execution flow, networking, database behaviour and framework internals.
+3. **Explore alternatives**
+
+   Why PostgreSQL instead of MongoDB here? Why a modular monolith instead of microservices? Why Kafka instead of BullMQ?
+4. **Implement through a challenge**
+
+   I'll give you a small, concrete implementation task. You write the code.
+5. **Break the implementation**
+
+   We'll reproduce bugs, concurrency issues, memory leaks, security vulnerabilities and production failures.
+6. **Fix and verify**
+
+   Implement the solution and write automated tests.
+7. **Senior engineering review**
+
+   Explain trade-offs, scalability, failure recovery and defend your decisions in interview questions.
+
+I'll review your code and reasoning, not simply give you the solution.
+
+If you struggle, I'll give progressive hints. If you're stuck, we'll work through the implementation together.
+
+We'll also maintain:
+
+- A project README.
+- Architecture diagrams.
+- Architecture Decision Records (ADRs).
+- Automated tests.
+- A learning and progress log.
+- Production incident write-ups.
+
+By the end, you'll have evidence of engineering ability rather than a project that merely looks good on GitHub.
+
+# **6. Let's actually start building**
+
+Challenge 0 — Project inception
+
+Before writing code, we need to think like engineers.
+
+A common mistake is starting with `npm create vite` or `nest new` without understanding what we're building.
+
+We're going to design the system first.
+
+## **Challenge 0.1 — Define the domain**
+
+Imagine CaseFlow has three types of users:
+
+| User          | Responsibilities                               |
+| ------------- | ---------------------------------------------- |
+| Investigator  | Create cases, search entities, upload evidence |
+| Supervisor    | Assign cases, review investigations            |
+| Administrator | Manage users, roles and system configuration   |
+
+A case might contain:
+
+```
+Case
+ ├── Case ID
+ ├── Title
+ ├── Description
+ ├── Status
+ ├── Priority
+ ├── Assigned Investigator
+ ├── Created By
+ ├── Entities
+ ├── Evidence
+ └── Activity History
+```
+
+But there are some questions we need to solve before implementation.
+
+## **Your first engineering challenge**
+
+I want you to design the domain yourself.
+
+**Question 1 — Case lifecycle**
+
+What statuses should an investigation case have?
+
+For example:
+
+```
+OPEN → IN_PROGRESS → CLOSED
+```
+
+Would you add `UNDER_REVIEW`, `REJECTED` or anything else? Why?
+
+**Question 2 — Entity relationships**
+
+Suppose one person is involved in three different investigations.
+
+Would you create three separate person records or one person record connected to three cases?
+
+Explain your database design.
+
+**Question 3 — Evidence**
+
+Suppose an investigator uploads a document.
+
+Would you store the actual document inside PostgreSQL or store it in S3 and keep its metadata in PostgreSQL?
+
+Why?
+
+**Question 4 — Architecture**
+
+Would you start with:
+
+- A modular monolith.
+- Microservices.
+- A serverless architecture.
+
+Pick one and defend your decision.
+
+## **Your first milestone**
+
+**CaseFlow — Domain Design**
+
+0% complete
+
+We won't start implementing the database until we have a defensible domain model.
+
+**One rule for this entire journey:** I won't rush you through 50 topics. We'll build CaseFlow one feature at a time, and every new technology will enter the project for a reason.
+
+Let's start with your four design decisions.
