@@ -62,8 +62,22 @@ docs/
 
 ## Getting Started
 
-Development setup instructions will be added
-as individual application components are implemented.
+Use Node 24, pnpm 12.26.0 and a running Docker daemon. From the repository root, run
+the following checks with disposable PostgreSQL 17 databases. No local credentials
+or existing CaseFlow database are needed.
+
+```sh
+pnpm install --frozen-lockfile
+pnpm --filter @caseflow/contracts build
+pnpm --filter @caseflow/api test
+pnpm --filter @caseflow/api test:integration
+pnpm --filter @caseflow/api test:e2e
+```
+
+See the [TypeORM guide](docs/learning/milestone-5.9-typeorm.md) for local API
+configuration, migrations and the read-only comparison with the legacy database.
+**Existing databases need a separate adoption review.** The original SQL directory
+contains historical experiments, including deliberately failing operations.
 
 ## Project Status
 

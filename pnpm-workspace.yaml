@@ -1,3 +1,7 @@
 packages:
   - 'apps/*'
   - 'packages/*'
+
+# tsx uses the platform binary packaged as an optional dependency.
+allowBuilds:
+  esbuild: false

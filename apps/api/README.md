@@ -27,6 +27,11 @@
 
 ## Project setup
 
+Build `@caseflow/contracts` from the workspace root first. The API requires
+database settings at startup. Follow the [CaseFlow PostgreSQL setup and migration guide](../../docs/learning/milestone-5.9-typeorm.md)
+before starting the server. PostgreSQL integration and HTTP tests use disposable
+Docker containers and generate their own credentials.
+
 ```bash
 $ pnpm install
 ```
@@ -49,6 +54,9 @@ $ pnpm run start:prod
 ```bash
 # unit tests
 $ pnpm run test
+
+# PostgreSQL integration tests
+$ pnpm run test:integration
 
 # e2e tests
 $ pnpm run test:e2e
